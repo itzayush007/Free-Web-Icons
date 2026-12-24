@@ -1,42 +1,45 @@
 <div align="center">
 
-# ⚡ Free Web Icons — SVG Icons Vault & CDN Showcase
+<img src="./assets/icons-header.svg" width="100%" alt="Free Web Icons — SVG Icons Vault & jsDelivr CDN" />
 
-**A curated collection of 105+ free, lightweight SVG icons with an interactive web gallery, instant jsDelivr CDN links, and 1-click copy.**
+<br />
 
-[![Live Demo](https://img.shields.io/badge/Live_Gallery-GitHub_Pages-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white)](https://itzayush007.github.io/Free-Web-Icons/)
-[![SVG Count](https://img.shields.io/badge/SVG_Icons-105+-22c55e?style=for-the-badge&logo=svg&logoColor=white)](https://itzayush007.github.io/Free-Web-Icons/)
-[![CDN](https://img.shields.io/badge/CDN-jsDelivr-E84D3D?style=for-the-badge&logo=jsdelivr&logoColor=white)](https://www.jsdelivr.com/)
-[![Automation](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](#automation)
-
-[🚀 **Browse Live Gallery**](https://itzayush007.github.io/Free-Web-Icons/) · [📄 **icons.json Manifest**](https://itzayush007.github.io/Free-Web-Icons/icons.json) · [🐛 **Request an Icon**](https://github.com/itzayush007/Free-Web-Icons/issues)
+[![Live Gallery](https://img.shields.io/badge/🚀_Live_Gallery-GitHub_Pages-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white)](https://itzayush007.github.io/Free-Web-Icons/)
+[![SVG Count](https://img.shields.io/badge/🎨_SVG_Icons-105+-22c55e?style=for-the-badge&logo=svg&logoColor=white)](https://itzayush007.github.io/Free-Web-Icons/)
+[![CDN](https://img.shields.io/badge/🌐_CDN-jsDelivr-E84D3D?style=for-the-badge&logo=jsdelivr&logoColor=white)](https://www.jsdelivr.com/)
+[![Automation](https://img.shields.io/badge/⚙️_Manifest-Auto_Script-7c3aed?style=for-the-badge&logo=nodedotjs&logoColor=white)](#automation--contributing)
 
 </div>
 
----
+<p align="center"><img src="./assets/icons-divider.svg" width="100%" alt="divider" /></p>
 
-## 📌 Overview
+## ⚡ Overview
 
-**Free Web Icons** is a developer-friendly open-source SVG icon vault hosted on GitHub Pages and accelerated by **jsDelivr CDN**. Developers can search, preview (in dark or light mode), and copy production-ready CDN URLs, HTML `<img>` tags, or raw SVG markup in a single click.
+**Free Web Icons** is a fast, open-source **SVG icon vault** with an interactive web showcase hosted on **GitHub Pages** and delivered globally via **jsDelivr CDN**.
 
----
+Search, preview in **dark or light mode**, and copy ready-to-use CDN URLs, HTML `<img>` tags, or raw SVG code in **one click**.
 
-## ✨ Features
+> [!TIP]
+> Every icon loads with the proper `image/svg+xml` MIME type via jsDelivr — zero rate limits and global edge caching!
 
-- 🌐 **Instant Global CDN Links** — High-speed `jsDelivr` CDN URLs with proper `image/svg+xml` MIME type and global caching.
-- 📋 **1-Click Copy** — Copy direct URLs, ready-to-use `<img>` tags, or raw SVG code straight to your clipboard.
-- 🔍 **Live Search & Category Filters** — Quickly find icons by name or category (Social, Books & Docs, Cart & E-Commerce, Help & Support, Location & Maps, Code & Dev, Scanner & QR).
-- 🔄 **Automated Manifest Sync** — Powered by `generate-icons.js` (Node.js) and `icons.json`, plus a Windows 1-click helper (`update-icons.bat`) for offline updates.
-- 🌓 **Dark / Light Theme Toggle** — Preview how icons look against both dark and light backgrounds.
-- 📱 **Fully Responsive** — Clean, modern grid layout across mobile, tablet, and desktop.
+<p align="center"><img src="./assets/icons-divider.svg" width="100%" alt="divider" /></p>
 
----
+## ✨ Highlights
+
+| Feature | Details |
+| :--- | :--- |
+| 🌐 **Global jsDelivr CDN** | Drop any icon into HTML, React, Next.js, Vue, or mobile apps instantly. |
+| 📋 **1-Click Copy** | Copy direct CDN URL, `<img>` tag, or raw SVG markup straight to clipboard. |
+| 🔍 **Live Search & Filters** | Social, Books, E-Commerce/Cart, Support, Location & Maps, Code/Dev, QR & Scanner. |
+| 🌓 **Dark / Light Preview** | Test icon contrast against both dark and light surfaces. |
+| 🔄 **Auto Manifest Sync** | Node.js generator (`generate-icons.js`) + `icons.json` + Windows helper (`update-icons.bat`). |
+| 📱 **Responsive Grid** | Smooth gallery layout across mobile, tablet & desktop. |
+
+<p align="center"><img src="./assets/icons-divider.svg" width="100%" alt="divider" /></p>
 
 ## 🚀 Quick Usage
 
-Use any icon directly in your **HTML, React, Next.js, Vue, or mobile project** via **jsDelivr CDN** (recommended):
-
-### 1. HTML `<img>` Tag (jsDelivr CDN)
+### 1️⃣ HTML `<img>` Tag via jsDelivr CDN *(Recommended)*
 ```html
 <img
   src="https://cdn.jsdelivr.net/gh/itzayush007/Free-Web-Icons@main/discord1.svg"
@@ -46,7 +49,7 @@ Use any icon directly in your **HTML, React, Next.js, Vue, or mobile project** v
 />
 ```
 
-### 2. GitHub Pages Direct URL
+### 2️⃣ GitHub Pages Direct URL
 ```html
 <img
   src="https://itzayush007.github.io/Free-Web-Icons/github1.svg"
@@ -56,7 +59,7 @@ Use any icon directly in your **HTML, React, Next.js, Vue, or mobile project** v
 />
 ```
 
-### 3. CSS Background Image
+### 3️⃣ CSS Background Icon
 ```css
 .icon-github {
   width: 24px;
@@ -67,49 +70,56 @@ Use any icon directly in your **HTML, React, Next.js, Vue, or mobile project** v
 }
 ```
 
-### 4. Programmatic Access via `icons.json`
+### 4️⃣ Fetch Manifest via JavaScript
 ```js
 const res = await fetch("https://itzayush007.github.io/Free-Web-Icons/icons.json");
 const icons = await res.json();
 console.log(icons);
 ```
 
----
+<p align="center"><img src="./assets/icons-divider.svg" width="100%" alt="divider" /></p>
 
-## 📂 Project Structure
+<details>
+<summary><b>📂 Click to view Project Structure</b></summary>
 
 ```text
 Free-Web-Icons/
+├── assets/                 # Custom SVG README banner & divider
 ├── index.html              # Interactive SVG gallery & 1-click copy UI
-├── icons.json              # Auto-generated icon manifest
-├── generate-icons.js       # Node.js script that scans SVGs and builds icons.json
-├── update-icons.bat        # Windows 1-click script for local manifest regeneration
-├── auto-update-icons.yml   # GitHub Actions workflow template (move to .github/workflows/ to enable auto-runs)
+├── icons.json              # Auto-generated icon manifest list
+├── generate-icons.js       # Node.js scanner that generates icons.json
+├── update-icons.bat        # Windows 1-click offline updater
+├── auto-update-icons.yml   # GitHub Actions workflow template
 ├── README.md               # Documentation
-└── *.svg                   # 105+ SVG icon assets
+└── *.svg                   # 105+ lightweight SVG icons
 ```
 
----
+</details>
 
-## 🤝 Automation & Contributing
-
-Want to add new icons?
+<details>
+<summary><b>🤝 Automation & Contributing</b></summary>
 
 1. **Fork** this repository.
-2. Drop your clean `.svg` icon files into the root folder (use descriptive kebab-case names like `arrow-right.svg`).
-3. Run the generator script to update `icons.json`:
+2. Add clean `.svg` icon files using descriptive kebab-case names (e.g., `arrow-right.svg`).
+3. Regenerate the manifest:
    ```bash
    node generate-icons.js
    ```
-   *(On Windows, you can also double-click `update-icons.bat`.)*
-4. Open a **Pull Request** describing the icons added.
+   *(On Windows, double-click `update-icons.bat`.)*
+4. Submit a **Pull Request** describing the icons added.
 
-> **Tip:** To trigger automatic `icons.json` updates on every push via GitHub Actions, ensure `auto-update-icons.yml` is placed inside `.github/workflows/auto-update-icons.yml`.
+> **Note:** To enable automatic GitHub Actions runs on every push, place `auto-update-icons.yml` inside `.github/workflows/auto-update-icons.yml`.
 
----
+</details>
 
-## 👨‍💻 Author
+<p align="center"><img src="./assets/icons-divider.svg" width="100%" alt="divider" /></p>
 
-**Ayush Kumar** — [@itzayush007](https://github.com/itzayush007)
+<div align="center">
 
-*Star ⭐ this repo if these icons save you time in your next project!*
+### 👨‍💻 Maintained by [Ayush Kumar](https://github.com/itzayush007)
+
+*Saved you time? Drop a ⭐ Star to support open-source icons!*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:7c3aed,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
+
+</div>

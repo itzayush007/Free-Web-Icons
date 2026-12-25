@@ -1,9 +1,10 @@
-const CACHE_NAME = 'free-web-icons-v1';
+const CACHE_NAME = 'free-web-icons-v2';
 const APP_SHELL = [
   './',
   './index.html',
   './icons.json',
   './manifest.json',
+  './assets/logo.svg',
   './assets/icon-192.png',
   './assets/icon-512.png'
 ];
@@ -30,8 +31,14 @@ self.addEventListener('fetch', (event) => {
   // Keep GitHub API & external origins network-only
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for HTML and manifest/data so new icons appear immediately
-  if (request.mode === 'navigate' || url.pathname.endsWith('icons.json') || url.pathname.endsWith('index.html')) {
+  // Network-first for HTML, manifest, icons.json, and logo so updates appear immediately
+  if (
+    request.mode === 'navigate' ||
+    url.pathname.endsWith('icons.json') ||
+    url.pathname.endsWith('index.html') ||
+    url.pathname.endsWith('manifest.json') ||
+    url.pathname.endsWith('logo.svg')
+  ) {
     event.respondWith(
       fetch(request)
         .then((res) => {

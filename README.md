@@ -5,7 +5,7 @@
 <br />
 
 [![Live Gallery](https://img.shields.io/badge/🚀_Live_Gallery-GitHub_Pages-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white)](https://itzayush007.github.io/Free-Web-Icons/)
-[![SVG Count](https://img.shields.io/badge/🎨_SVG_Icons-105+-22c55e?style=for-the-badge&logo=svg&logoColor=white)](https://itzayush007.github.io/Free-Web-Icons/)
+[![SVG Count](https://img.shields.io/badge/🎨_SVG_Icons-155+-22c55e?style=for-the-badge&logo=svg&logoColor=white)](https://itzayush007.github.io/Free-Web-Icons/)
 [![CDN](https://img.shields.io/badge/🌐_CDN-jsDelivr-E84D3D?style=for-the-badge&logo=jsdelivr&logoColor=white)](https://www.jsdelivr.com/)
 [![Automation](https://img.shields.io/badge/⚙️_Manifest-Auto_Script-7c3aed?style=for-the-badge&logo=nodedotjs&logoColor=white)](#automation--contributing)
 
@@ -34,6 +34,7 @@ Search, preview in **dark or light mode**, and copy ready-to-use CDN URLs, HTML 
 | 🌓 **Dark / Light Preview** | Test icon contrast against both dark and light surfaces. |
 | 🔄 **Auto Manifest Sync** | Node.js generator (`generate-icons.js`) + `icons.json` + Windows helper (`update-icons.bat`). |
 | 📱 **Responsive Grid** | Smooth gallery layout across mobile, tablet & desktop. |
+| 🖥️ **Add to Desktop / PWA** | Install as a standalone app (`manifest.json` + `sw.js`) or download `.url` / `.webloc` / `.desktop` shortcuts. |
 
 <p align="center"><img src="./assets/icons-divider.svg" width="100%" alt="divider" /></p>
 
@@ -91,7 +92,7 @@ Free-Web-Icons/
 ├── update-icons.bat        # Windows 1-click offline updater
 ├── auto-update-icons.yml   # GitHub Actions workflow template
 ├── README.md               # Documentation
-└── *.svg                   # 105+ lightweight SVG icons
+└── *.svg                   # 155+ lightweight SVG icons (incl. 50 new icons)
 ```
 
 </details>

@@ -1,72 +1,1242 @@
 [
   {
+    "filename": "alert-triangle.svg",
+    "name": "Alert Triangle",
+    "size": "0.37 KB",
+    "category": "Users & Alerts",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "archive-box.svg",
+    "name": "Archive Box",
+    "size": "0.32 KB",
+    "category": "Files & Cloud",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "arrow-down.svg",
+    "name": "Arrow Down",
+    "size": "0.26 KB",
+    "category": "Arrows & Nav",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "arrow-left.svg",
+    "name": "Arrow Left",
+    "size": "0.26 KB",
+    "category": "Arrows & Nav",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "arrow-right.svg",
+    "name": "Arrow Right",
+    "size": "0.26 KB",
+    "category": "Arrows & Nav",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "arrow-up.svg",
+    "name": "Arrow Up",
+    "size": "0.26 KB",
+    "category": "Arrows & Nav",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "arrow-up-right.svg",
+    "name": "Arrow Up Right",
+    "size": "0.26 KB",
+    "category": "Arrows & Nav",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "bell-off.svg",
+    "name": "Bell Off",
+    "size": "0.41 KB",
+    "category": "Users & Alerts",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "bell-ring.svg",
+    "name": "Bell Ring",
+    "size": "0.28 KB",
+    "category": "Users & Alerts",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "bookmark.svg",
+    "name": "Bookmark",
+    "size": "0.25 KB",
+    "category": "Users & Alerts",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "calendar-date.svg",
+    "name": "Calendar Date",
+    "size": "0.36 KB",
+    "category": "UI & Time",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "camera.svg",
+    "name": "Camera",
+    "size": "0.31 KB",
+    "category": "Media & Audio",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "chevron-down.svg",
+    "name": "Chevron Down",
+    "size": "0.22 KB",
+    "category": "Arrows & Nav",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "chevron-right.svg",
+    "name": "Chevron Right",
+    "size": "0.22 KB",
+    "category": "Arrows & Nav",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "clock-time.svg",
+    "name": "Clock Time",
+    "size": "0.26 KB",
+    "category": "UI & Time",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "cloud-download.svg",
+    "name": "Cloud Download",
+    "size": "0.33 KB",
+    "category": "Files & Cloud",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "cloud-upload.svg",
+    "name": "Cloud Upload",
+    "size": "0.33 KB",
+    "category": "Files & Cloud",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "database.svg",
+    "name": "Database",
+    "size": "0.32 KB",
+    "category": "Files & Cloud",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "download-tray.svg",
+    "name": "Download Tray",
+    "size": "0.32 KB",
+    "category": "Files & Cloud",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "external-link.svg",
+    "name": "External Link",
+    "size": "0.33 KB",
+    "category": "Arrows & Nav",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "eye-hidden.svg",
+    "name": "Eye Hidden",
+    "size": "0.45 KB",
+    "category": "UI & Time",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "eye-visible.svg",
+    "name": "Eye Visible",
+    "size": "0.27 KB",
+    "category": "UI & Time",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "file-text.svg",
+    "name": "File Text",
+    "size": "0.41 KB",
+    "category": "Files & Cloud",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "folder-open.svg",
+    "name": "Folder Open",
+    "size": "0.31 KB",
+    "category": "Files & Cloud",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "headphones.svg",
+    "name": "Headphones",
+    "size": "0.36 KB",
+    "category": "Media & Audio",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "heart-outline.svg",
+    "name": "Heart Outline",
+    "size": "0.33 KB",
+    "category": "Users & Alerts",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "image-gallery.svg",
+    "name": "Image Gallery",
+    "size": "0.32 KB",
+    "category": "Media & Audio",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "info-circle.svg",
+    "name": "Info Circle",
+    "size": "0.30 KB",
+    "category": "Users & Alerts",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "lightning-bolt.svg",
+    "name": "Lightning Bolt",
+    "size": "0.24 KB",
+    "category": "UI & Time",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "lock-closed.svg",
+    "name": "Lock Closed",
+    "size": "0.28 KB",
+    "category": "UI & Time",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "menu-bars.svg",
+    "name": "Menu Bars",
+    "size": "0.30 KB",
+    "category": "Arrows & Nav",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "microphone.svg",
+    "name": "Microphone",
+    "size": "0.37 KB",
+    "category": "Media & Audio",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "moon-dark.svg",
+    "name": "Moon Dark",
+    "size": "0.24 KB",
+    "category": "UI & Time",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "music-note.svg",
+    "name": "Music Note",
+    "size": "0.28 KB",
+    "category": "Media & Audio",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "paperclip.svg",
+    "name": "Paperclip",
+    "size": "0.31 KB",
+    "category": "Files & Cloud",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "pause-circle.svg",
+    "name": "Pause Circle",
+    "size": "0.30 KB",
+    "category": "Media & Audio",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "play-circle.svg",
+    "name": "Play Circle",
+    "size": "0.28 KB",
+    "category": "Media & Audio",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "refresh-cw.svg",
+    "name": "Refresh Cw",
+    "size": "0.34 KB",
+    "category": "Arrows & Nav",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "rocket-launch.svg",
+    "name": "Rocket Launch",
+    "size": "0.50 KB",
+    "category": "UI & Time",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "star-outline.svg",
+    "name": "Star Outline",
+    "size": "0.30 KB",
+    "category": "Users & Alerts",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "sun-light.svg",
+    "name": "Sun Light",
+    "size": "0.59 KB",
+    "category": "UI & Time",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "trash-bin.svg",
+    "name": "Trash Bin",
+    "size": "0.38 KB",
+    "category": "Files & Cloud",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "unlock-open.svg",
+    "name": "Unlock Open",
+    "size": "0.28 KB",
+    "category": "UI & Time",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "upload-tray.svg",
+    "name": "Upload Tray",
+    "size": "0.32 KB",
+    "category": "Files & Cloud",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "user-circle.svg",
+    "name": "User Circle",
+    "size": "0.29 KB",
+    "category": "Users & Alerts",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "user-plus.svg",
+    "name": "User Plus",
+    "size": "0.35 KB",
+    "category": "Users & Alerts",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "users-group.svg",
+    "name": "Users Group",
+    "size": "0.35 KB",
+    "category": "Users & Alerts",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "video-cam.svg",
+    "name": "Video Cam",
+    "size": "0.28 KB",
+    "category": "Media & Audio",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "volume-high.svg",
+    "name": "Volume High",
+    "size": "0.33 KB",
+    "category": "Media & Audio",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "volume-mute.svg",
+    "name": "Volume Mute",
+    "size": "0.32 KB",
+    "category": "Media & Audio",
+    "isNew": true,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "books-1.svg",
+    "name": "Books 1",
+    "size": "0.40 KB",
+    "category": "Books & Nature",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "books-2.svg",
+    "name": "Books 2",
+    "size": "1.77 KB",
+    "category": "Books & Nature",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "books-3.svg",
+    "name": "Books 3",
+    "size": "1.94 KB",
+    "category": "Books & Nature",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "books-4.svg",
+    "name": "Books 4",
+    "size": "1.74 KB",
+    "category": "Books & Nature",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "books-5.svg",
+    "name": "Books 5",
+    "size": "3.79 KB",
+    "category": "Books & Nature",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "books 6.svg",
+    "name": "Books 6",
+    "size": "2.55 KB",
+    "category": "Books & Nature",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "books-7.svg",
+    "name": "Books 7",
+    "size": "2.97 KB",
+    "category": "Books & Nature",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "bug-svgrepo-com.svg",
+    "name": "Bug",
+    "size": "2.56 KB",
+    "category": "Dev & Code",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "bug-svgrepo-com (1).svg",
+    "name": "Bug 1",
+    "size": "1.76 KB",
+    "category": "Dev & Code",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "bug-svgrepo-com (2).svg",
+    "name": "Bug 2",
+    "size": "2.46 KB",
+    "category": "Dev & Code",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "bug-svgrepo-com (3).svg",
+    "name": "Bug 3",
+    "size": "0.54 KB",
+    "category": "Dev & Code",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "cart-check-svgrepo-com.svg",
+    "name": "Cart Check",
+    "size": "1.79 KB",
+    "category": "Commerce",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "cart-plus-svgrepo-com.svg",
+    "name": "Cart Plus",
+    "size": "0.62 KB",
+    "category": "Commerce",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "cart-plus-svgrepo-com (1).svg",
+    "name": "Cart Plus 1",
+    "size": "1.76 KB",
+    "category": "Commerce",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "cart-shopping-fast-svgrepo-com.svg",
+    "name": "Cart Shopping Fast",
+    "size": "0.60 KB",
+    "category": "Commerce",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "chrome-icons1.svg",
+    "name": "Chrome Icons 1",
+    "size": "1.04 KB",
+    "category": "Social",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "code-1.svg",
+    "name": "Code 1",
+    "size": "0.59 KB",
+    "category": "Dev & Code",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "code-3.svg",
+    "name": "Code 3",
+    "size": "0.37 KB",
+    "category": "Dev & Code",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "code-4.svg",
+    "name": "Code 4",
+    "size": "1.83 KB",
+    "category": "Dev & Code",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "code-5.svg",
+    "name": "Code 5",
+    "size": "13.36 KB",
+    "category": "Dev & Code",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "code-circle 1.svg",
+    "name": "Code Circle 1",
+    "size": "1.95 KB",
+    "category": "Dev & Code",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "customer-service-svgrepo-com.svg",
+    "name": "Customer Service",
+    "size": "0.53 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "customer-service-svgrepo-com (1).svg",
+    "name": "Customer Service 1",
+    "size": "1.58 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "customer-service-svgrepo-com (2).svg",
+    "name": "Customer Service 2",
+    "size": "11.96 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "customer-service-24-hours-svgrepo-com.svg",
+    "name": "Customer Service 24 Hours",
+    "size": "5.02 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "customer-service-agent-svgrepo-com.svg",
+    "name": "Customer Service Agent",
+    "size": "0.89 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "customer-service-communication-customer-service-sister-paper-svgrepo-com.svg",
+    "name": "Customer Service Communication Customer Service Sister Paper",
+    "size": "4.44 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "customer-service-mic-svgrepo-com.svg",
+    "name": "Customer Service Mic",
+    "size": "1.16 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
     "filename": "discord1.svg",
     "name": "Discord 1",
     "size": "1.22 KB",
     "category": "Social",
-    "updatedAt": "2026-10-27"
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "file-pencil-alt-svgrepo-com.svg",
+    "name": "File Pencil Alt",
+    "size": "1.10 KB",
+    "category": "Books & Nature",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
   },
   {
     "filename": "github1.svg",
     "name": "Github 1",
     "size": "3.70 KB",
     "category": "Social",
-    "updatedAt": "2026-10-27"
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "github2.svg",
+    "name": "Github 2",
+    "size": "2.35 KB",
+    "category": "Social",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "help-svgrepo-com.svg",
+    "name": "Help",
+    "size": "25.18 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "help-svgrepo-com (1).svg",
+    "name": "Help 1",
+    "size": "1.01 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "help-svgrepo-com (2).svg",
+    "name": "Help 2",
+    "size": "0.81 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "help-svgrepo-com (3).svg",
+    "name": "Help 3",
+    "size": "2.77 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "help-desk-log-svgrepo-com.svg",
+    "name": "Help Desk Log",
+    "size": "2.33 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "help-faq-svgrepo-com.svg",
+    "name": "Help Faq",
+    "size": "0.97 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "help-info-information-svgrepo-com.svg",
+    "name": "Help Info Information",
+    "size": "1.07 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "home-1-svgrepo-com.svg",
+    "name": "Home 1",
+    "size": "1.69 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "home-angle-svgrepo-com.svg",
+    "name": "Home Angle",
+    "size": "0.83 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "home-communication-svgrepo-com.svg",
+    "name": "Home Communication",
+    "size": "9.16 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "home-smile-angle-svgrepo-com.svg",
+    "name": "Home Smile Angle",
+    "size": "0.89 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
   },
   {
     "filename": "instagram1.svg",
     "name": "Instagram 1",
     "size": "1.01 KB",
     "category": "Social",
-    "updatedAt": "2026-10-27"
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "language-svgrepo-com.svg",
+    "name": "Language",
+    "size": "3.24 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "language-svgrepo-com (1).svg",
+    "name": "Language 1",
+    "size": "0.81 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "language-circle-svgrepo-com.svg",
+    "name": "Language Circle",
+    "size": "0.93 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "language-square-svgrepo-com.svg",
+    "name": "Language Square",
+    "size": "0.97 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
   },
   {
     "filename": "linkedin1.svg",
     "name": "Linkedin 1",
     "size": "0.98 KB",
     "category": "Social",
-    "updatedAt": "2026-10-27"
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "location-svgrepo-com.svg",
+    "name": "Location",
+    "size": "1.36 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "location-1-svgrepo-com.svg",
+    "name": "Location 1",
+    "size": "0.72 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "location-svgrepo-com (1).svg",
+    "name": "Location 1",
+    "size": "17.14 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "location-svgrepo-com (2).svg",
+    "name": "Location 2",
+    "size": "2.40 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "location-svgrepo-com (3).svg",
+    "name": "Location 3",
+    "size": "1.59 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "location-check-svgrepo-com.svg",
+    "name": "Location Check",
+    "size": "0.44 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "location-disable-svgrepo-com.svg",
+    "name": "Location Disable",
+    "size": "0.88 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "location-pin-svgrepo-com.svg",
+    "name": "Location Pin",
+    "size": "0.80 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "location-pin-svgrepo-com (1).svg",
+    "name": "Location Pin 1",
+    "size": "1.07 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "location-pin-svgrepo-com (2).svg",
+    "name": "Location Pin 2",
+    "size": "0.90 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "location-pin-slash-svgrepo-com.svg",
+    "name": "Location Pin Slash",
+    "size": "0.56 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "mail-svgrepo-com.svg",
+    "name": "Mail",
+    "size": "0.57 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "mail-plus-svgrepo-com.svg",
+    "name": "Mail Plus",
+    "size": "0.87 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "mail-star-svgrepo-com.svg",
+    "name": "Mail Star",
+    "size": "1.00 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "map-location-svgrepo-com.svg",
+    "name": "Map Location",
+    "size": "3.04 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "map-location-svgrepo-com (1).svg",
+    "name": "Map Location 1",
+    "size": "2.87 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "map-location-svgrepo-com (2).svg",
+    "name": "Map Location 2",
+    "size": "1.97 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "map-location-svgrepo-com (3).svg",
+    "name": "Map Location 3",
+    "size": "2.36 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "pin-1.svg",
+    "name": "Pin 1",
+    "size": "1.40 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "pin-2.svg",
+    "name": "Pin 2",
+    "size": "1.20 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "pin-3.svg",
+    "name": "Pin 3",
+    "size": "2.10 KB",
+    "category": "Location & Maps",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
   },
   {
     "filename": "scan-qr1.svg",
     "name": "Scan Qr 1",
     "size": "0.57 KB",
-    "category": "Scanner & QR",
-    "updatedAt": "2026-10-27"
+    "category": "Search & QR",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
   },
   {
     "filename": "scanQR2.svg",
     "name": "Scan QR 2",
     "size": "1.99 KB",
-    "category": "Scanner & QR",
-    "updatedAt": "2026-10-27"
+    "category": "Search & QR",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "search-alt-2-svgrepo-com.svg",
+    "name": "Search Alt 2",
+    "size": "0.48 KB",
+    "category": "Search & QR",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "search-circle-svgrepo-com.svg",
+    "name": "Search Circle",
+    "size": "0.85 KB",
+    "category": "Search & QR",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "search-favorite-svgrepo-com.svg",
+    "name": "Search Favorite",
+    "size": "1.06 KB",
+    "category": "Search & QR",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "search-favorite-1-svgrepo-com.svg",
+    "name": "Search Favorite 1",
+    "size": "0.92 KB",
+    "category": "Search & QR",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "search-folder-svgrepo-com.svg",
+    "name": "Search Folder",
+    "size": "1.20 KB",
+    "category": "Search & QR",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "search-square-svgrepo-com.svg",
+    "name": "Search Square",
+    "size": "1.39 KB",
+    "category": "Search & QR",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "security-1.svg",
+    "name": "Security 1",
+    "size": "0.90 KB",
+    "category": "Security",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "security-2.svg",
+    "name": "Security 2",
+    "size": "0.35 KB",
+    "category": "Security",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "security-3.svg",
+    "name": "Security 3",
+    "size": "0.91 KB",
+    "category": "Security",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "security-4.svg",
+    "name": "Security 4",
+    "size": "1.65 KB",
+    "category": "Security",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "seed-1.svg",
+    "name": "Seed 1",
+    "size": "1.12 KB",
+    "category": "Books & Nature",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "seed-2.svg",
+    "name": "Seed 2",
+    "size": "0.85 KB",
+    "category": "Books & Nature",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "seedling-1.svg",
+    "name": "Seedling 1",
+    "size": "0.44 KB",
+    "category": "Books & Nature",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "seedling-2.svg",
+    "name": "Seedling 2",
+    "size": "0.55 KB",
+    "category": "Books & Nature",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
   },
   {
     "filename": "settings1.svg",
     "name": "Settings 1",
     "size": "1.13 KB",
     "category": "System",
-    "updatedAt": "2026-10-27"
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "share-1.svg",
+    "name": "Share 1",
+    "size": "0.49 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "share-2.svg",
+    "name": "Share 2",
+    "size": "1.40 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "share-3.svg",
+    "name": "Share 3",
+    "size": "1.47 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "share-4.svg",
+    "name": "Share 4",
+    "size": "0.73 KB",
+    "category": "Support & Comm",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "shop-1.svg",
+    "name": "Shop 1",
+    "size": "0.66 KB",
+    "category": "Commerce",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "sprout-1.svg",
+    "name": "Sprout 1",
+    "size": "1.05 KB",
+    "category": "Books & Nature",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "sprout-2.svg",
+    "name": "Sprout 2",
+    "size": "1.18 KB",
+    "category": "Books & Nature",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
   },
   {
     "filename": "telegram-svgrepo-com.svg",
-    "name": "Telegram Svgrepo Com",
+    "name": "Telegram",
     "size": "1.26 KB",
     "category": "Social",
-    "updatedAt": "2026-10-27"
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "terminl 1.svg",
+    "name": "Terminal 1",
+    "size": "1.08 KB",
+    "category": "Dev & Code",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "terminal-2.svg",
+    "name": "Terminal 2",
+    "size": "1.60 KB",
+    "category": "Dev & Code",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "terminal-3.svg",
+    "name": "Terminal 3",
+    "size": "0.87 KB",
+    "category": "Dev & Code",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "terminal-5.svg",
+    "name": "Terminal 5",
+    "size": "0.87 KB",
+    "category": "Dev & Code",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "tick-2-svgrepo-com.svg",
+    "name": "Tick 2",
+    "size": "2.62 KB",
+    "category": "System",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "tick-circle-svgrepo-com.svg",
+    "name": "Tick Circle",
+    "size": "0.39 KB",
+    "category": "System",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "tick-double-svgrepo-com.svg",
+    "name": "Tick Double",
+    "size": "0.38 KB",
+    "category": "System",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "filename": "tick-square-svgrepo-com.svg",
+    "name": "Tick Square",
+    "size": "0.63 KB",
+    "category": "System",
+    "isNew": false,
+    "updatedAt": "2026-12-25"
   },
   {
     "filename": "twitter1.svg",
     "name": "Twitter 1",
     "size": "0.99 KB",
     "category": "Social",
-    "updatedAt": "2026-10-27"
+    "isNew": false,
+    "updatedAt": "2026-12-25"
   },
   {
     "filename": "youtube1.svg",
     "name": "Youtube 1",
     "size": "0.61 KB",
     "category": "Social",
-    "updatedAt": "2026-10-27"
+    "isNew": false,
+    "updatedAt": "2026-12-25"
   }
 ]

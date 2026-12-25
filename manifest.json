@@ -1,0 +1,46 @@
+{
+  "name": "Free Web Icons — SVG Vault & CDN",
+  "short_name": "Web Icons",
+  "description": "155+ lightweight open-source SVG icons with live animation preview and 1-click jsDelivr CDN copy.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#080c12",
+  "theme_color": "#0ea5e9",
+  "categories": ["developer", "design", "utilities"],
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Explore 50 New Icons",
+      "short_name": "New 50",
+      "url": "./#catalog",
+      "icons": [{ "src": "./assets/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Usage Guide",
+      "short_name": "Guide",
+      "url": "./#guide",
+      "icons": [{ "src": "./assets/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
